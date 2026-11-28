@@ -1,5 +1,8 @@
 # kafka-fwd
 
+> **kafka-fwd is no longer maintained.** It has been superseded by
+> [Kaferry](https://github.com/pagrus7/kaferry).
+
 Standalone message forwarding tool for Apache Kafka. Build in Go,
 leverages Confluent [client for Apache Kafka](https://github.com/confluentinc/confluent-kafka-go)
 
